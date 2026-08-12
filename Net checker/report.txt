@@ -1,0 +1,39 @@
+﻿Network Status Report
+Computer: DESKTOP-TRDVLJ8
+Generated: 08/12/2026 02:53:23
+Source file: C:\Users\USER\Desktop\Net checker\network_report.txt
+============================================================
+
+Summary
+  Adapters found:          4
+  Active (working) IP:     1
+  APIPA / no DHCP:         
+  No IP assigned:          3
+
+Overall status: NETWORK OK - at least one adapter has a valid IP address.
+
+------------------------------------------------------------
+Adapter: Ethernet adapter Ethernet
+  MAC Address:  18-DB-F2-1D-4F-B2
+  IPv4 Address: (none)
+  Subnet Mask:  (none)
+  Status: No IP assigned
+------------------------------------------------------------
+Adapter: Wireless LAN adapter Local Area Connection* 1
+  MAC Address:  E4-A7-A0-E7-60-3B
+  IPv4 Address: (none)
+  Subnet Mask:  (none)
+  Status: No IP assigned
+------------------------------------------------------------
+Adapter: Wireless LAN adapter Local Area Connection* 10
+  MAC Address:  E6-A7-A0-E7-60-3A
+  IPv4 Address: (none)
+  Subnet Mask:  (none)
+  Status: No IP assigned
+------------------------------------------------------------
+Adapter: Wireless LAN adapter Wi-Fi
+  MAC Address:  E4-A7-A0-E7-60-3A
+  IPv4 Address: 192.168.0.5
+  Subnet Mask:  255.255.255.0 (/24)
+  Status: Private LAN address (192.168.0.0/16 range)
+

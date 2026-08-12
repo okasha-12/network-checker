@@ -1,0 +1,15 @@
+Network Configuration Report
+Computer: DESKTOP-TRDVLJ8
+Generated: Wed 08/12/2026  2:53:40.53
+============================================================
+
+Ethernet adapter Ethernet:
+   Physical Address. . . . . . . . . : 18-DB-F2-1D-4F-B2
+Wireless LAN adapter Local Area Connection* 1:
+   Physical Address. . . . . . . . . : E4-A7-A0-E7-60-3B
+Wireless LAN adapter Local Area Connection* 10:
+   Physical Address. . . . . . . . . : E6-A7-A0-E7-60-3A
+Wireless LAN adapter Wi-Fi:
+   Physical Address. . . . . . . . . : E4-A7-A0-E7-60-3A
+   IPv4 Address. . . . . . . . . . . : 192.168.0.5(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
